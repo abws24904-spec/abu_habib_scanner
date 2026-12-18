@@ -1,0 +1,30 @@
+name: abu_habib_scanner
+description: تطبيق أبو حبيب لتصوير طبقات الأرض وتحليل الفراغات بالذكاء الاصطناعي
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  flutter_blue_plus: ^1.32.12
+  flutter_bluetooth_serial: ^0.4.0
+  permission_handler: ^11.3.1
+  tflite_flutter: ^0.10.4
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+  shared_preferences: ^2.3.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
